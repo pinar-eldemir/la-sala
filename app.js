@@ -32,6 +32,8 @@
     filter: "all",
     search: "",
     sort: "watched-desc",
+    pageSize: 48,
+    visibleCount: 48,
     activeMovieId: null,
     selectedMoods: new Set(),
     constellationPoints: [],
@@ -329,15 +331,60 @@
     }
   }
 
+  function posterGradient(seedStr) {
+    const palettes = [
+      ["#3a1f1c", "#170e0d"],
+      ["#1d2e33", "#0e1518"],
+      ["#2e2618", "#14110c"],
+      ["#271f33", "#120e17"],
+      ["#1d3025", "#0d1611"],
+      ["#3b2416", "#160f0a"],
+      ["#2b2226", "#141012"],
+    ];
+    let h = 0;
+    for (let i = 0; i < seedStr.length; i++) h = (h * 31 + seedStr.charCodeAt(i)) >>> 0;
+    const [c1, c2] = palettes[h % palettes.length];
+    return `linear-gradient(155deg, ${c1} 0%, ${c2} 100%)`;
+  }
+
   function posterHtml(m) {
     if (m.poster) {
       return `<img src="${escapeHtml(m.poster)}" alt="${escapeHtml(m.title)} poster" loading="lazy" />`;
     }
-    return `<div class="poster-fallback">${escapeHtml(m.title)}</div>`;
+    return `
+      <div class="poster-fallback" style="background:${posterGradient(m.slug || m.title)}">
+        <span class="poster-fallback-year">${m.year || "ARCHIVE"}</span>
+        <span class="poster-fallback-title">${escapeHtml(m.title)}</span>
+        <span class="poster-fallback-stars">${formatStars(m.rating)}</span>
+      </div>
+    `;
+  }
+
+  function renderLoadMore(stage, total, shown) {
+    if (shown >= total) return;
+    const bar = document.createElement("div");
+    bar.className = "load-more-bar";
+    bar.innerHTML = `
+      <span class="mono-meta">Showing ${shown} of ${total} reels</span>
+      <div style="display:flex;gap:0.65rem;flex-wrap:wrap;justify-content:center">
+        <button class="btn-secondary" type="button" id="loadMoreBtn">Load ${Math.min(state.pageSize, total - shown)} More</button>
+        <button class="btn-ghost" type="button" id="showAllBtn">Show All ${total}</button>
+      </div>
+    `;
+    stage.appendChild(bar);
+    bar.querySelector("#loadMoreBtn").addEventListener("click", () => {
+      state.visibleCount += state.pageSize;
+      renderStage();
+    });
+    bar.querySelector("#showAllBtn").addEventListener("click", () => {
+      state.visibleCount = total;
+      renderStage();
+    });
   }
 
   function renderJournalView(stage, movies) {
-    stage.innerHTML = `<div class="journal-grid">${movies
+    const slice = movies.slice(0, state.visibleCount);
+    stage.innerHTML = `<div class="journal-grid">${slice
       .map((m) => {
         const note = getNote(m);
         const noted = hasCustomNote(m);
@@ -385,10 +432,12 @@
         }
       });
     });
+    renderLoadMore(stage, movies.length, slice.length);
   }
 
   function renderContactSheetView(stage, movies) {
-    stage.innerHTML = `<div class="contact-sheet">${movies
+    const slice = movies.slice(0, state.visibleCount);
+    stage.innerHTML = `<div class="contact-sheet">${slice
       .map((m, idx) => {
         const frameNum = `${String(idx + 1).padStart(2, "0")}A`;
         const noted = hasCustomNote(m);
@@ -414,11 +463,13 @@
     stage.querySelectorAll(".contact-frame").forEach((el) => {
       el.addEventListener("click", () => openModal(el.dataset.id, false));
     });
+    renderLoadMore(stage, movies.length, slice.length);
   }
 
   function renderDiaryView(stage, movies) {
+    const slice = movies.slice(0, state.visibleCount);
     const groups = new Map();
-    for (const m of movies) {
+    for (const m of slice) {
       const key = formatMonthHeading(m.watchedDate);
       if (!groups.has(key)) groups.set(key, []);
       groups.get(key).push(m);
@@ -437,10 +488,13 @@
               const note = getNote(m);
               const noted = hasCustomNote(m);
               const line = note?.pullQuote || (note?.essay ? note.essay.slice(0, 100) : "");
+              const thumb = m.poster
+                ? `<img class="diary-thumb" src="${escapeHtml(m.poster)}" alt="" loading="lazy" />`
+                : `<div class="diary-thumb diary-thumb-fallback" style="background:${posterGradient(m.slug || m.title)}">${escapeHtml((m.title || "?").slice(0, 1))}</div>`;
               return `
                 <div class="diary-row" data-id="${escapeHtml(m.id)}">
                   <span class="diary-day">${formatDayShort(m.watchedDate)}</span>
-                  <img class="diary-thumb" src="${escapeHtml(m.poster || "")}" alt="" loading="lazy" />
+                  ${thumb}
                   <div class="diary-main">
                     <h4>${escapeHtml(m.title)} <span class="mono-meta">(${m.year || "—"})</span></h4>
                     ${line ? `<p>${escapeHtml(line)}</p>` : ""}
@@ -459,6 +513,7 @@
     stage.querySelectorAll(".diary-row").forEach((row) => {
       row.addEventListener("click", () => openModal(row.dataset.id, false));
     });
+    renderLoadMore(stage, movies.length, slice.length);
   }
 
   // View 4: Experimental Interactive Constellation Canvas
@@ -706,8 +761,12 @@
     const idx = state.movies.indexOf(movie);
     const reelNo = `#${String(state.movies.length - idx).padStart(3, "0")}`;
 
-    $("modalPoster").src = movie.poster || "";
-    $("modalPoster").alt = `${movie.title} poster`;
+    const posterFrame = $("modalPoster").parentElement;
+    if (movie.poster) {
+      posterFrame.innerHTML = `<img id="modalPoster" src="${escapeHtml(movie.poster)}" alt="${escapeHtml(movie.title)} poster" />`;
+    } else {
+      posterFrame.innerHTML = `<div id="modalPoster" class="poster-fallback" style="background:${posterGradient(movie.slug || movie.title)}"><span class="poster-fallback-year">${movie.year || "ARCHIVE"}</span><span class="poster-fallback-title" style="font-size:1.85rem">${escapeHtml(movie.title)}</span><span class="poster-fallback-stars" style="font-size:1rem">${formatStars(movie.rating)}</span></div>`;
+    }
     $("modalWatchedDate").textContent = `WATCHED ${formatDate(movie.watchedDate).toUpperCase()}`;
     $("modalLikedBadge").hidden = !movie.liked;
     $("modalRewatchBadge").hidden = !movie.rewatch;
@@ -1062,17 +1121,20 @@
         $("quickFilters").querySelectorAll(".pill").forEach((p) => p.classList.remove("active"));
         pill.classList.add("active");
         state.filter = pill.dataset.filter;
+        state.visibleCount = state.pageSize;
         renderStage();
       });
     });
 
     $("searchInput").addEventListener("input", (e) => {
       state.search = e.target.value;
+      state.visibleCount = state.pageSize;
       renderStage();
     });
 
     $("sortSelect").addEventListener("change", (e) => {
       state.sort = e.target.value;
+      state.visibleCount = state.pageSize;
       renderStage();
     });
 
