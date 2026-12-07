@@ -3,10 +3,55 @@
     "username": "pinar_eldemir",
     "displayName": "Pınar Eldemir",
     "profileUrl": "https://letterboxd.com/pinar_eldemir/",
-    "syncedAt": "2026-12-06T15:23:01.417708+00:00"
+    "syncedAt": "2026-12-07T18:44:15.476093+00:00"
   },
-  "count": 732,
+  "count": 735,
   "movies": [
+    {
+      "id": "calendar-girls__2026-12-07",
+      "slug": "calendar-girls",
+      "title": "Calendar Girls",
+      "year": 2003,
+      "watchedDate": "2026-12-07",
+      "pubDate": "Tue, 8 Dec 2026 07:03:14 +1300",
+      "rating": 5.0,
+      "liked": false,
+      "rewatch": false,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/7/6/4/0/47640-calendar-girls-0-600-0-900-crop.jpg?v=a7f6727d99",
+      "letterboxdUrl": "https://letterboxd.com/pinar_eldemir/film/calendar-girls/",
+      "tmdbId": "8696",
+      "letterboxdReview": ""
+    },
+    {
+      "id": "meatball-2025-1__2026-12-06",
+      "slug": "meatball-2025-1",
+      "title": "Meatball",
+      "year": 2025,
+      "watchedDate": "2026-12-06",
+      "pubDate": "Mon, 7 Dec 2026 06:36:30 +1300",
+      "rating": 5.0,
+      "liked": false,
+      "rewatch": false,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/4/2/7/5/4/7/1427547-meatball-1-0-600-0-900-crop.jpg?v=5c1614eb4b",
+      "letterboxdUrl": "https://letterboxd.com/pinar_eldemir/film/meatball-2025-1/",
+      "tmdbId": "1553376",
+      "letterboxdReview": ""
+    },
+    {
+      "id": "nimic__2026-12-06",
+      "slug": "nimic",
+      "title": "Nimic",
+      "year": 2019,
+      "watchedDate": "2026-12-06",
+      "pubDate": "Mon, 7 Dec 2026 04:28:28 +1300",
+      "rating": null,
+      "liked": false,
+      "rewatch": false,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/4/8/5/4/4/548544-nimic-0-600-0-900-crop.jpg?v=42267fe212",
+      "letterboxdUrl": "https://letterboxd.com/pinar_eldemir/film/nimic/",
+      "tmdbId": "621749",
+      "letterboxdReview": ""
+    },
     {
       "id": "kelly-2020__2026-12-06",
       "slug": "kelly-2020",
