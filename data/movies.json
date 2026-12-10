@@ -3,10 +3,25 @@
     "username": "pinar_eldemir",
     "displayName": "Pınar Eldemir",
     "profileUrl": "https://letterboxd.com/pinar_eldemir/",
-    "syncedAt": "2026-12-09T20:10:14.479158+00:00"
+    "syncedAt": "2026-12-10T22:07:10.275423+00:00"
   },
-  "count": 737,
+  "count": 738,
   "movies": [
+    {
+      "id": "matteo-lane-the-al-dente-special__2026-12-09",
+      "slug": "matteo-lane-the-al-dente-special",
+      "title": "Matteo Lane: The Al Dente Special",
+      "year": 2025,
+      "watchedDate": "2026-12-09",
+      "pubDate": "Thu, 10 Dec 2026 10:56:33 +1300",
+      "rating": 5.0,
+      "liked": false,
+      "rewatch": false,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/4/5/5/7/7/1345577-matteo-lane-the-al-dente-special-0-600-0-900-crop.jpg?v=1e0f2d5521",
+      "letterboxdUrl": "https://letterboxd.com/pinar_eldemir/film/matteo-lane-the-al-dente-special/",
+      "tmdbId": "1468108",
+      "letterboxdReview": ""
+    },
     {
       "id": "the-art-of-getting-by__2026-12-08",
       "slug": "the-art-of-getting-by",
