@@ -3,10 +3,25 @@
     "username": "pinar_eldemir",
     "displayName": "Pınar Eldemir",
     "profileUrl": "https://letterboxd.com/pinar_eldemir/",
-    "syncedAt": "2026-12-10T22:07:10.275423+00:00"
+    "syncedAt": "2026-12-11T22:59:32.186686+00:00"
   },
-  "count": 738,
+  "count": 739,
   "movies": [
+    {
+      "id": "sanki-birden-ikimiz__2026-12-10",
+      "slug": "sanki-birden-ikimiz",
+      "title": "Sanki Birden İkimiz",
+      "year": 2026,
+      "watchedDate": "2026-12-10",
+      "pubDate": "Fri, 11 Dec 2026 11:58:42 +1300",
+      "rating": 5.0,
+      "liked": false,
+      "rewatch": false,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/6/1/2/8/4/4/1612844-sanki-birden-ikimiz-0-600-0-900-crop.jpg?v=26a01f5a90",
+      "letterboxdUrl": "https://letterboxd.com/pinar_eldemir/film/sanki-birden-ikimiz/",
+      "tmdbId": "1747445",
+      "letterboxdReview": ""
+    },
     {
       "id": "matteo-lane-the-al-dente-special__2026-12-09",
       "slug": "matteo-lane-the-al-dente-special",
