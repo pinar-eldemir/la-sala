@@ -3,10 +3,25 @@
     "username": "pinar_eldemir",
     "displayName": "Pınar Eldemir",
     "profileUrl": "https://letterboxd.com/pinar_eldemir/",
-    "syncedAt": "2026-12-11T22:59:32.186686+00:00"
+    "syncedAt": "2026-12-12T21:44:26.875557+00:00"
   },
-  "count": 739,
+  "count": 740,
   "movies": [
+    {
+      "id": "married-life-2024__2026-12-11",
+      "slug": "married-life-2024",
+      "title": "Married Life",
+      "year": 2024,
+      "watchedDate": "2026-12-11",
+      "pubDate": "Sat, 12 Dec 2026 12:33:30 +1300",
+      "rating": 5.0,
+      "liked": true,
+      "rewatch": false,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/2/9/4/7/6/1129476-married-life-0-600-0-900-crop.jpg?v=e8b62d1820",
+      "letterboxdUrl": "https://letterboxd.com/pinar_eldemir/film/married-life-2024/",
+      "tmdbId": "1246651",
+      "letterboxdReview": ""
+    },
     {
       "id": "sanki-birden-ikimiz__2026-12-10",
       "slug": "sanki-birden-ikimiz",
