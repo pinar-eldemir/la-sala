@@ -3,10 +3,40 @@
     "username": "pinar_eldemir",
     "displayName": "Pınar Eldemir",
     "profileUrl": "https://letterboxd.com/pinar_eldemir/",
-    "syncedAt": "2026-12-12T21:44:26.875557+00:00"
+    "syncedAt": "2026-12-13T21:02:09.480659+00:00"
   },
-  "count": 740,
+  "count": 742,
   "movies": [
+    {
+      "id": "see-how-they-run-2022__2026-12-13",
+      "slug": "see-how-they-run-2022",
+      "title": "See How They Run",
+      "year": 2022,
+      "watchedDate": "2026-12-13",
+      "pubDate": "Sun, 13 Dec 2026 23:27:00 +1300",
+      "rating": 4.0,
+      "liked": false,
+      "rewatch": false,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/6/8/6/5/1/0/686510-see-how-they-run-0-600-0-900-crop.jpg?v=6f39272362",
+      "letterboxdUrl": "https://letterboxd.com/pinar_eldemir/film/see-how-they-run-2022/",
+      "tmdbId": "766475",
+      "letterboxdReview": ""
+    },
+    {
+      "id": "two-weeks__2026-12-13",
+      "slug": "two-weeks",
+      "title": "Two Weeks",
+      "year": 2006,
+      "watchedDate": "2026-12-13",
+      "pubDate": "Mon, 14 Dec 2026 09:10:57 +1300",
+      "rating": 5.0,
+      "liked": false,
+      "rewatch": false,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/1/1/5/3/41153-two-weeks-0-600-0-900-crop.jpg?v=d3c35bb51c",
+      "letterboxdUrl": "https://letterboxd.com/pinar_eldemir/film/two-weeks/",
+      "tmdbId": "17179",
+      "letterboxdReview": ""
+    },
     {
       "id": "married-life-2024__2026-12-11",
       "slug": "married-life-2024",
