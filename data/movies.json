@@ -3,10 +3,25 @@
     "username": "pinar_eldemir",
     "displayName": "Pınar Eldemir",
     "profileUrl": "https://letterboxd.com/pinar_eldemir/",
-    "syncedAt": "2026-12-16T16:49:08.514903+00:00"
+    "syncedAt": "2026-12-17T12:34:46.232940+00:00"
   },
-  "count": 742,
+  "count": 743,
   "movies": [
+    {
+      "id": "harry-potter-and-the-philosophers-stone__2026-12-16",
+      "slug": "harry-potter-and-the-philosophers-stone",
+      "title": "Harry Potter and the Philosopher's Stone",
+      "year": 2001,
+      "watchedDate": "2026-12-16",
+      "pubDate": "Thu, 17 Dec 2026 09:56:37 +1300",
+      "rating": 5.0,
+      "liked": false,
+      "rewatch": true,
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/5t/cj/6w/6e/harrypotter2-0-600-0-900-crop.jpg?v=0053b4ed93",
+      "letterboxdUrl": "https://letterboxd.com/pinar_eldemir/film/harry-potter-and-the-philosophers-stone/1/",
+      "tmdbId": "671",
+      "letterboxdReview": ""
+    },
     {
       "id": "see-how-they-run-2022__2026-12-13",
       "slug": "see-how-they-run-2022",
