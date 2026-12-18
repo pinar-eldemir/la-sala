@@ -3,10 +3,55 @@
     "username": "pinar_eldemir",
     "displayName": "Pınar Eldemir",
     "profileUrl": "https://letterboxd.com/pinar_eldemir/",
-    "syncedAt": "2026-12-17T12:34:46.232940+00:00"
+    "syncedAt": "2026-12-18T12:09:57.869231+00:00"
   },
-  "count": 743,
+  "count": 746,
   "movies": [
+    {
+      "id": "a-different-kind-of-mourn__2026-12-17",
+      "slug": "a-different-kind-of-mourn",
+      "title": "A Different Kind of Mourn",
+      "year": 2022,
+      "watchedDate": "2026-12-17",
+      "pubDate": "Fri, 18 Dec 2026 10:16:17 +1300",
+      "rating": 5.0,
+      "liked": false,
+      "rewatch": false,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/1/1/7/6/5/1011765-farkl-bir-yas-0-600-0-900-crop.jpg?v=a3fd036a2b",
+      "letterboxdUrl": "https://letterboxd.com/pinar_eldemir/film/a-different-kind-of-mourn/",
+      "tmdbId": "1122191",
+      "letterboxdReview": ""
+    },
+    {
+      "id": "a-ruthless-desire-for-simplicity__2026-12-17",
+      "slug": "a-ruthless-desire-for-simplicity",
+      "title": "A Ruthless Desire For Simplicity",
+      "year": 2021,
+      "watchedDate": "2026-12-17",
+      "pubDate": "Fri, 18 Dec 2026 10:01:03 +1300",
+      "rating": 5.0,
+      "liked": false,
+      "rewatch": false,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/8/7/3/2/7/1087327-a-ruthless-desire-for-simplicity-0-600-0-900-crop.jpg?v=611f69ba4b",
+      "letterboxdUrl": "https://letterboxd.com/pinar_eldemir/film/a-ruthless-desire-for-simplicity/",
+      "tmdbId": "1202721",
+      "letterboxdReview": ""
+    },
+    {
+      "id": "harry-potter-and-the-chamber-of-secrets__2026-12-17",
+      "slug": "harry-potter-and-the-chamber-of-secrets",
+      "title": "Harry Potter and the Chamber of Secrets",
+      "year": 2002,
+      "watchedDate": "2026-12-17",
+      "pubDate": "Fri, 18 Dec 2026 08:08:05 +1300",
+      "rating": 5.0,
+      "liked": false,
+      "rewatch": true,
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/rj/yc/zl/ex/g8IQhqYYLERU0UxjVaySP46PFEZ-0-600-0-900-crop.jpg?v=d867145245",
+      "letterboxdUrl": "https://letterboxd.com/pinar_eldemir/film/harry-potter-and-the-chamber-of-secrets/1/",
+      "tmdbId": "672",
+      "letterboxdReview": ""
+    },
     {
       "id": "harry-potter-and-the-philosophers-stone__2026-12-16",
       "slug": "harry-potter-and-the-philosophers-stone",
