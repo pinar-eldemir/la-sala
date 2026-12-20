@@ -3,10 +3,25 @@
     "username": "pinar_eldemir",
     "displayName": "Pınar Eldemir",
     "profileUrl": "https://letterboxd.com/pinar_eldemir/",
-    "syncedAt": "2026-12-19T11:37:44.057682+00:00"
+    "syncedAt": "2026-12-20T11:46:42.448121+00:00"
   },
-  "count": 746,
+  "count": 747,
   "movies": [
+    {
+      "id": "harry-potter-and-the-prisoner-of-azkaban__2026-12-20",
+      "slug": "harry-potter-and-the-prisoner-of-azkaban",
+      "title": "Harry Potter and the Prisoner of Azkaban",
+      "year": 2004,
+      "watchedDate": "2026-12-20",
+      "pubDate": "Mon, 21 Dec 2026 00:22:23 +1300",
+      "rating": 5.0,
+      "liked": false,
+      "rewatch": true,
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/a3/0q/kf/h8/jUFjMoLh8T2CWzHUSjKCojI5SHu-0-600-0-900-crop.jpg?v=6285ee260e",
+      "letterboxdUrl": "https://letterboxd.com/pinar_eldemir/film/harry-potter-and-the-prisoner-of-azkaban/1/",
+      "tmdbId": "673",
+      "letterboxdReview": ""
+    },
     {
       "id": "a-different-kind-of-mourn__2026-12-17",
       "slug": "a-different-kind-of-mourn",
