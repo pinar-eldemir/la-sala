@@ -3,10 +3,25 @@
     "username": "pinar_eldemir",
     "displayName": "Pınar Eldemir",
     "profileUrl": "https://letterboxd.com/pinar_eldemir/",
-    "syncedAt": "2026-12-20T11:46:42.448121+00:00"
+    "syncedAt": "2026-12-21T14:31:01.606249+00:00"
   },
-  "count": 747,
+  "count": 748,
   "movies": [
+    {
+      "id": "harry-potter-and-the-goblet-of-fire__2026-12-20",
+      "slug": "harry-potter-and-the-goblet-of-fire",
+      "title": "Harry Potter and the Goblet of Fire",
+      "year": 2005,
+      "watchedDate": "2026-12-20",
+      "pubDate": "Mon, 21 Dec 2026 06:30:31 +1300",
+      "rating": 5.0,
+      "liked": false,
+      "rewatch": true,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/4/5/0/51450-harry-potter-and-the-goblet-of-fire-0-600-0-900-crop.jpg?v=6b5c9896c9",
+      "letterboxdUrl": "https://letterboxd.com/pinar_eldemir/film/harry-potter-and-the-goblet-of-fire/1/",
+      "tmdbId": "674",
+      "letterboxdReview": ""
+    },
     {
       "id": "harry-potter-and-the-prisoner-of-azkaban__2026-12-20",
       "slug": "harry-potter-and-the-prisoner-of-azkaban",
