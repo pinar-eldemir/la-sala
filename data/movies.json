@@ -3,10 +3,40 @@
     "username": "pinar_eldemir",
     "displayName": "Pınar Eldemir",
     "profileUrl": "https://letterboxd.com/pinar_eldemir/",
-    "syncedAt": "2026-12-22T13:39:06.523278+00:00"
+    "syncedAt": "2026-12-23T13:16:31.417547+00:00"
   },
-  "count": 748,
+  "count": 750,
   "movies": [
+    {
+      "id": "condition-2025__2026-12-22",
+      "slug": "condition-2025",
+      "title": "Condition",
+      "year": 2025,
+      "watchedDate": "2026-12-22",
+      "pubDate": "Wed, 23 Dec 2026 10:35:57 +1300",
+      "rating": null,
+      "liked": false,
+      "rewatch": false,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/8/4/9/4/6/1284946-condition-1-0-600-0-900-crop.jpg?v=ae374b5519",
+      "letterboxdUrl": "https://letterboxd.com/pinar_eldemir/film/condition-2025/",
+      "tmdbId": "1401345",
+      "letterboxdReview": ""
+    },
+    {
+      "id": "dinner-2014-1__2026-12-22",
+      "slug": "dinner-2014-1",
+      "title": "Dinner",
+      "year": 2014,
+      "watchedDate": "2026-12-22",
+      "pubDate": "Wed, 23 Dec 2026 10:19:32 +1300",
+      "rating": null,
+      "liked": false,
+      "rewatch": false,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/6/4/9/2/6/8/649268-dinner-0-600-0-900-crop.jpg?v=6d5e3e61a0",
+      "letterboxdUrl": "https://letterboxd.com/pinar_eldemir/film/dinner-2014-1/",
+      "tmdbId": "726533",
+      "letterboxdReview": ""
+    },
     {
       "id": "harry-potter-and-the-goblet-of-fire__2026-12-20",
       "slug": "harry-potter-and-the-goblet-of-fire",
