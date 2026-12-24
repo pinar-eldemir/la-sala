@@ -3,10 +3,55 @@
     "username": "pinar_eldemir",
     "displayName": "Pınar Eldemir",
     "profileUrl": "https://letterboxd.com/pinar_eldemir/",
-    "syncedAt": "2026-12-23T13:16:31.417547+00:00"
+    "syncedAt": "2026-12-24T13:26:36.976376+00:00"
   },
-  "count": 750,
+  "count": 753,
   "movies": [
+    {
+      "id": "harry-potter-and-the-half-blood-prince__2026-12-24",
+      "slug": "harry-potter-and-the-half-blood-prince",
+      "title": "Harry Potter and the Half-Blood Prince",
+      "year": 2009,
+      "watchedDate": "2026-12-24",
+      "pubDate": "Fri, 25 Dec 2026 00:38:18 +1300",
+      "rating": 5.0,
+      "liked": false,
+      "rewatch": true,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/3/8/5/51385-harry-potter-and-the-half-blood-prince-0-600-0-900-crop.jpg?v=789e7859c8",
+      "letterboxdUrl": "https://letterboxd.com/pinar_eldemir/film/harry-potter-and-the-half-blood-prince/1/",
+      "tmdbId": "767",
+      "letterboxdReview": ""
+    },
+    {
+      "id": "elf__2026-12-23",
+      "slug": "elf",
+      "title": "Elf",
+      "year": 2003,
+      "watchedDate": "2026-12-23",
+      "pubDate": "Thu, 24 Dec 2026 09:26:47 +1300",
+      "rating": 5.0,
+      "liked": false,
+      "rewatch": false,
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/na/qh/1q/84/lJqIgDqRr3nw3PiGu7ESCANCs9I-0-600-0-900-crop.jpg?v=fa8da1bae4",
+      "letterboxdUrl": "https://letterboxd.com/pinar_eldemir/film/elf/",
+      "tmdbId": "10719",
+      "letterboxdReview": ""
+    },
+    {
+      "id": "harry-potter-and-the-order-of-the-phoenix__2026-12-23",
+      "slug": "harry-potter-and-the-order-of-the-phoenix",
+      "title": "Harry Potter and the Order of the Phoenix",
+      "year": 2007,
+      "watchedDate": "2026-12-23",
+      "pubDate": "Thu, 24 Dec 2026 05:13:51 +1300",
+      "rating": 5.0,
+      "liked": false,
+      "rewatch": true,
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/wd/w4/n0/yj/g6n8G0xPnBVUIKKK41sNmbZB5h4-0-600-0-900-crop.jpg?v=57af08b652",
+      "letterboxdUrl": "https://letterboxd.com/pinar_eldemir/film/harry-potter-and-the-order-of-the-phoenix/1/",
+      "tmdbId": "675",
+      "letterboxdReview": ""
+    },
     {
       "id": "condition-2025__2026-12-22",
       "slug": "condition-2025",
