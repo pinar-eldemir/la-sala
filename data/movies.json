@@ -3,10 +3,25 @@
     "username": "pinar_eldemir",
     "displayName": "Pınar Eldemir",
     "profileUrl": "https://letterboxd.com/pinar_eldemir/",
-    "syncedAt": "2026-12-25T13:15:24.955661+00:00"
+    "syncedAt": "2026-12-26T12:36:24.625762+00:00"
   },
-  "count": 753,
+  "count": 754,
   "movies": [
+    {
+      "id": "harry-potter-and-the-deathly-hallows-part-1__2026-12-25",
+      "slug": "harry-potter-and-the-deathly-hallows-part-1",
+      "title": "Harry Potter and the Deathly Hallows: Part 1",
+      "year": 2010,
+      "watchedDate": "2026-12-25",
+      "pubDate": "Sat, 26 Dec 2026 11:01:01 +1300",
+      "rating": 5.0,
+      "liked": false,
+      "rewatch": true,
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/u8/tj/88/3v/harry-potter-and-the-deathly-hallows-part-i-original-0-600-0-900-crop.jpg?v=a31050208d",
+      "letterboxdUrl": "https://letterboxd.com/pinar_eldemir/film/harry-potter-and-the-deathly-hallows-part-1/1/",
+      "tmdbId": "12444",
+      "letterboxdReview": ""
+    },
     {
       "id": "harry-potter-and-the-half-blood-prince__2026-12-24",
       "slug": "harry-potter-and-the-half-blood-prince",
