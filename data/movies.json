@@ -3,10 +3,25 @@
     "username": "pinar_eldemir",
     "displayName": "Pınar Eldemir",
     "profileUrl": "https://letterboxd.com/pinar_eldemir/",
-    "syncedAt": "2026-12-28T15:48:59.877685+00:00"
+    "syncedAt": "2026-12-29T14:41:47.169367+00:00"
   },
-  "count": 756,
+  "count": 757,
   "movies": [
+    {
+      "id": "trap-2024__2026-12-28",
+      "slug": "trap-2024",
+      "title": "Trap",
+      "year": 2024,
+      "watchedDate": "2026-12-28",
+      "pubDate": "Tue, 29 Dec 2026 04:49:54 +1300",
+      "rating": 4.0,
+      "liked": false,
+      "rewatch": false,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/9/3/1/1/6/4/931164-trap-0-600-0-900-crop.jpg?v=23298a998e",
+      "letterboxdUrl": "https://letterboxd.com/pinar_eldemir/film/trap-2024/",
+      "tmdbId": "1032823",
+      "letterboxdReview": ""
+    },
     {
       "id": "cleopatras-final-secret__2026-12-27",
       "slug": "cleopatras-final-secret",
