@@ -3,10 +3,25 @@
     "username": "pinar_eldemir",
     "displayName": "Pınar Eldemir",
     "profileUrl": "https://letterboxd.com/pinar_eldemir/",
-    "syncedAt": "2026-12-29T14:41:47.169367+00:00"
+    "syncedAt": "2026-12-30T13:48:40.118451+00:00"
   },
-  "count": 757,
+  "count": 758,
   "movies": [
+    {
+      "id": "titanic-the-digital-resurrection__2026-12-29",
+      "slug": "titanic-the-digital-resurrection",
+      "title": "Titanic: The Digital Resurrection",
+      "year": 2025,
+      "watchedDate": "2026-12-29",
+      "pubDate": "Wed, 30 Dec 2026 06:52:42 +1300",
+      "rating": 5.0,
+      "liked": false,
+      "rewatch": false,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/3/4/0/6/6/1334066-titanic-the-digital-resurrection-0-600-0-900-crop.jpg?v=73be81ece7",
+      "letterboxdUrl": "https://letterboxd.com/pinar_eldemir/film/titanic-the-digital-resurrection/",
+      "tmdbId": "1457124",
+      "letterboxdReview": ""
+    },
     {
       "id": "trap-2024__2026-12-28",
       "slug": "trap-2024",
@@ -11365,100 +11380,112 @@
   ],
   "lists": [
     {
-      "title": "Academy Awards, Best Picture (1927 - present)",
-      "url": "https://letterboxd.com/pinar_eldemir/list/academy-awards-best-picture-1927-present/",
-      "summary": "Best Picture winners of Academy Awards since 1927",
+      "title": "To watch - Movies - 2027",
+      "url": "https://letterboxd.com/pinar_eldemir/list/to-watch-movies-2027/",
+      "summary": "...plus 72 more. View the full list on Letterboxd.",
       "sampleFilms": [
         {
-          "title": "Wings",
-          "url": "https://letterboxd.com/film/wings/"
+          "title": "Lost Highway",
+          "url": "https://letterboxd.com/film/lost-highway/"
         },
         {
-          "title": "The Broadway Melody",
-          "url": "https://letterboxd.com/film/the-broadway-melody/"
+          "title": "An Autumn's Tale",
+          "url": "https://letterboxd.com/film/an-autumns-tale/"
         },
         {
-          "title": "All Quiet on the Western Front",
-          "url": "https://letterboxd.com/film/all-quiet-on-the-western-front/"
+          "title": "Three Identical Strangers",
+          "url": "https://letterboxd.com/film/three-identical-strangers/"
         },
         {
-          "title": "Cavalcade",
-          "url": "https://letterboxd.com/film/cavalcade/"
+          "title": "Artificial",
+          "url": "https://letterboxd.com/film/artificial-2026/"
         },
         {
-          "title": "It Happened One Night",
-          "url": "https://letterboxd.com/film/it-happened-one-night/"
+          "title": "Bot Love",
+          "url": "https://letterboxd.com/film/bot-love/"
         },
         {
-          "title": "Mutiny on the Bounty",
-          "url": "https://letterboxd.com/film/mutiny-on-the-bounty/"
+          "title": "Paterson",
+          "url": "https://letterboxd.com/film/paterson/"
         },
         {
-          "title": "The Great Ziegfeld",
-          "url": "https://letterboxd.com/film/the-great-ziegfeld/"
+          "title": "The Wave",
+          "url": "https://letterboxd.com/film/the-wave-2008/"
         },
         {
-          "title": "The Life of Emile Zola",
-          "url": "https://letterboxd.com/film/the-life-of-emile-zola/"
+          "title": "Fjord",
+          "url": "https://letterboxd.com/film/fjord-2026/"
         },
         {
-          "title": "You Can't Take It with You",
-          "url": "https://letterboxd.com/film/you-cant-take-it-with-you/"
+          "title": "Butterflies",
+          "url": "https://letterboxd.com/film/butterflies-2018/"
         },
         {
-          "title": "Gone with the Wind",
-          "url": "https://letterboxd.com/film/gone-with-the-wind/"
+          "title": "Toll Booth",
+          "url": "https://letterboxd.com/film/toll-booth/"
         }
       ],
       "totalSampled": 10
     },
     {
-      "title": "FIPRESCI (1946-2025)",
-      "url": "https://letterboxd.com/pinar_eldemir/list/fipresci-1946-2025/",
-      "summary": "This is a list for the movies that I want to watch from the movies awarded in FIPRESCI.",
+      "title": "To watch - Shorts - 2027",
+      "url": "https://letterboxd.com/pinar_eldemir/list/to-watch-shorts-2027/",
+      "summary": "...plus 4 more. View the full list on Letterboxd.",
       "sampleFilms": [
         {
-          "title": "Farrebique, or the Four Seasons",
-          "url": "https://letterboxd.com/film/farrebique-or-the-four-seasons/"
+          "title": "Acayip",
+          "url": "https://letterboxd.com/film/acayip/"
         },
         {
-          "title": "Devil in the Flesh",
-          "url": "https://letterboxd.com/film/devil-in-the-flesh/"
+          "title": "Rapunzel",
+          "url": "https://letterboxd.com/film/rapunzel-2010/"
         },
         {
-          "title": "Orpheus",
-          "url": "https://letterboxd.com/film/orpheus/"
+          "title": "We Need to Talk About Dilan",
+          "url": "https://letterboxd.com/film/we-need-to-talk-about-dilan/"
         },
         {
-          "title": "Miracle in Milan",
-          "url": "https://letterboxd.com/film/miracle-in-milan/"
+          "title": "I Lost My Mother's Ashes",
+          "url": "https://letterboxd.com/film/i-lost-my-mothers-ashes/"
         },
         {
-          "title": "Beauties of the Night",
-          "url": "https://letterboxd.com/film/beauties-of-the-night/"
+          "title": "What's Virgin Mean?",
+          "url": "https://letterboxd.com/film/whats-virgin-mean/"
         },
         {
-          "title": "Before the Deluge",
-          "url": "https://letterboxd.com/film/before-the-deluge/"
+          "title": "Vote Gavin Lyle",
+          "url": "https://letterboxd.com/film/vote-gavin-lyle/"
         },
         {
-          "title": "Death of a Cyclist",
-          "url": "https://letterboxd.com/film/death-of-a-cyclist/"
+          "title": "like moths to light",
+          "url": "https://letterboxd.com/film/like-moths-to-light/"
         },
         {
-          "title": "Gervaise",
-          "url": "https://letterboxd.com/film/gervaise/"
+          "title": "+10k",
+          "url": "https://letterboxd.com/film/10k/"
         },
         {
-          "title": "Be Dear to Me",
-          "url": "https://letterboxd.com/film/be-dear-to-me/"
+          "title": "For Here Am I Sitting in a Tin Can Far Above the World",
+          "url": "https://letterboxd.com/film/for-here-am-i-sitting-in-a-tin-can-far-above/"
         },
         {
-          "title": "Woman in a Dressing Gown",
-          "url": "https://letterboxd.com/film/woman-in-a-dressing-gown/"
+          "title": "City of Owls",
+          "url": "https://letterboxd.com/film/city-of-owls/"
         }
       ],
       "totalSampled": 10
+    },
+    {
+      "title": "To watch - TV Series - 2027",
+      "url": "https://letterboxd.com/pinar_eldemir/list/to-watch-tv-series-2027/",
+      "summary": "",
+      "sampleFilms": [
+        {
+          "title": "The Crowded Room",
+          "url": "https://letterboxd.com/film/the-crowded-room/"
+        }
+      ],
+      "totalSampled": 1
     }
   ]
 }
