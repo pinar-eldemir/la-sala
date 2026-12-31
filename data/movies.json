@@ -3,10 +3,25 @@
     "username": "pinar_eldemir",
     "displayName": "Pınar Eldemir",
     "profileUrl": "https://letterboxd.com/pinar_eldemir/",
-    "syncedAt": "2026-12-30T13:48:40.118451+00:00"
+    "syncedAt": "2026-12-31T14:00:14.863469+00:00"
   },
-  "count": 758,
+  "count": 759,
   "movies": [
+    {
+      "id": "lady-parts-2024__2026-12-30",
+      "slug": "lady-parts-2024",
+      "title": "Lady Parts",
+      "year": 2024,
+      "watchedDate": "2026-12-30",
+      "pubDate": "Thu, 31 Dec 2026 05:33:30 +1300",
+      "rating": 5.0,
+      "liked": false,
+      "rewatch": false,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/4/5/7/7/9/1145779-lady-parts-2024-0-600-0-900-crop.jpg?v=e578b79d7d",
+      "letterboxdUrl": "https://letterboxd.com/pinar_eldemir/film/lady-parts-2024/",
+      "tmdbId": "1261875",
+      "letterboxdReview": ""
+    },
     {
       "id": "titanic-the-digital-resurrection__2026-12-29",
       "slug": "titanic-the-digital-resurrection",
