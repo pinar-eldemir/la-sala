@@ -3,10 +3,40 @@
     "username": "pinar_eldemir",
     "displayName": "Pınar Eldemir",
     "profileUrl": "https://letterboxd.com/pinar_eldemir/",
-    "syncedAt": "2026-12-31T14:00:14.863469+00:00"
+    "syncedAt": "2027-01-01T14:40:21.971648+00:00"
   },
-  "count": 759,
+  "count": 761,
   "movies": [
+    {
+      "id": "obsession-2025__2027-01-01",
+      "slug": "obsession-2025",
+      "title": "Obsession",
+      "year": 2025,
+      "watchedDate": "2027-01-01",
+      "pubDate": "Sat, 2 Jan 2027 02:46:17 +1300",
+      "rating": 5.0,
+      "liked": false,
+      "rewatch": false,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/3/4/4/7/2/1234472-obsession-2025-2-0-600-0-900-crop.jpg?v=cff6fc00b6",
+      "letterboxdUrl": "https://letterboxd.com/pinar_eldemir/film/obsession-2025/",
+      "tmdbId": "1339713",
+      "letterboxdReview": ""
+    },
+    {
+      "id": "harry-potter-and-the-deathly-hallows-part-2__2026-12-31",
+      "slug": "harry-potter-and-the-deathly-hallows-part-2",
+      "title": "Harry Potter and the Deathly Hallows: Part 2",
+      "year": 2011,
+      "watchedDate": "2026-12-31",
+      "pubDate": "Fri, 1 Jan 2027 11:03:25 +1300",
+      "rating": 5.0,
+      "liked": false,
+      "rewatch": true,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/4/5/8/0/44580-harry-potter-and-the-deathly-hallows-part-2-0-600-0-900-crop.jpg?v=66f3769773",
+      "letterboxdUrl": "https://letterboxd.com/pinar_eldemir/film/harry-potter-and-the-deathly-hallows-part-2/1/",
+      "tmdbId": "12445",
+      "letterboxdReview": ""
+    },
     {
       "id": "lady-parts-2024__2026-12-30",
       "slug": "lady-parts-2024",
@@ -11397,7 +11427,7 @@
     {
       "title": "To watch - Movies - 2027",
       "url": "https://letterboxd.com/pinar_eldemir/list/to-watch-movies-2027/",
-      "summary": "...plus 72 more. View the full list on Letterboxd.",
+      "summary": "...plus 74 more. View the full list on Letterboxd.",
       "sampleFilms": [
         {
           "title": "Lost Highway",
